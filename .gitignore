@@ -1,0 +1,27 @@
+# Local assistant instructions
+AGENT.md
+AGENTS.md
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.temp
